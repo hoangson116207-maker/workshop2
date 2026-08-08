@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant Workspace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-icon">⚡</div>
+                <h2>AI Workspace</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">💬 Trò chuyện AI</a>
+                <a href="#" class="nav-item">📚 Tri thức RAG</a>
+                <a href="#" class="nav-item">⚙️ Cấu hình Tools</a>
+            </nav>
+            <div class="status-card">
+                <div class="status-indicator online"></div>
+                <span>Server API: Ready</span>
+            </div>
+        </aside>
+
+        <!-- Main Chat Panel -->
+        <main class="chat-panel">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>Trợ lý AI Thông minh</h1>
+                    <p>Tích hợp RAG, ReAct Stream & Tool Calling</p>
+                </div>
+            </header>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message assistant">
+                    <div class="avatar">🤖</div>
+                    <div class="message-content">
+                        Xin chào! Tôi là Trợ lý AI của bạn. Tôi có thể hỗ trợ tra cứu tri thức doanh nghiệp (RAG), thực hiện phép tính hoặc tra cứu thời tiết bằng công cụ Tool Calling.
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <div class="input-box">
+                    <input type="text" id="userInput" placeholder="Nhập câu hỏi của bạn (ví dụ: Hỏi thời tiết Hà Nội, tính 15 * 4)..." autocomplete="off">
+                    <button id="sendBtn">
+                        <span>Gửi</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

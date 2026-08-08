@@ -1,0 +1,7 @@
+fastapi==0.110.0
+uvicorn==0.28.0
+openai==1.14.1
+chromadb==0.4.24
+pypdf==4.1.0
+python-dotenv==1.0.1
+pydantic==2.6.4
